@@ -1,0 +1,88 @@
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
+
+export function Hero() {
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      const offset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+      
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth"
+      });
+    }
+  };
+
+  return (
+    <section
+      id="hero"
+      className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-accent/30 to-background overflow-hidden"
+    >
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent" />
+      
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+        <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000">
+          <div className="inline-block">
+            <p className="text-sm md:text-base text-muted-foreground tracking-widest uppercase mb-2">
+              Booth Rentals Available! Also hiring stylists
+            </p>
+            <p className="text-lg md:text-xl text-primary font-semibold">
+              (512) 249-5267
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-tight">
+              <span className="block font-serif italic text-3xl md:text-4xl text-primary mb-4">
+                WELCOME To
+              </span>
+              AMZ Salon
+            </h1>
+            <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-primary italic">
+              Transform your looks with us!
+            </p>
+          </div>
+
+          <p className="max-w-3xl mx-auto text-base md:text-lg lg:text-xl text-foreground/90 leading-relaxed px-4">
+            Our salon is a full service hair salon providing the best in hair designs, cuts, facial, 
+            coloring, highlights, treatments, Brazilian blowout, eyebrows threading, waxing and body 
+            wax located in 183 North Austin area. We create a look that expresses your unique style 
+            and personality.
+          </p>
+
+          <p className="max-w-2xl mx-auto text-sm md:text-base text-muted-foreground leading-relaxed px-4">
+            AMZ also provides facial treatments and massage services to satisfy your personal needs 
+            at a reasonable price. Our dedicated and licensed staff will make sure you receive the 
+            comfort and care you need.
+          </p>
+
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-6">
+            <Button
+              size="lg"
+              onClick={() => scrollToSection("contact")}
+              className="group text-base md:text-lg px-8 py-6 rounded-full"
+              data-testid="button-book-appointment"
+            >
+              Book Appointment
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </Button>
+            <Button
+              size="lg"
+              variant="outline"
+              onClick={() => scrollToSection("services")}
+              className="text-base md:text-lg px-8 py-6 rounded-full bg-background/50 backdrop-blur-sm"
+              data-testid="button-view-services"
+            >
+              View Services
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
+    </section>
+  );
+}
