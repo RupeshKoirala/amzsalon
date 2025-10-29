@@ -35,7 +35,9 @@ export function Navigation() {
     { name: "Services", id: "services" },
     { name: "Pricing", id: "pricing" },
     { name: "Gallery", id: "gallery" },
+    { name: "Stylists", id: "stylists" },
     { name: "Testimonials", id: "testimonials" },
+    { name: "Booking", id: "booking" },
     { name: "Contact", id: "contact" },
   ];
 

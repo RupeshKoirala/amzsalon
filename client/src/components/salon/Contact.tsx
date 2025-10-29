@@ -261,6 +261,24 @@ export function Contact() {
                 </div>
               </CardContent>
             </Card>
+
+            <Card className="border-card-border overflow-hidden">
+              <CardContent className="p-0">
+                <div className="aspect-video w-full">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3443.5959767677516!2d-97.7889!3d30.3976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644cb48e3f1f7eb%3A0x8a8e8e8e8e8e8e8e!2s12518%20Research%20Blvd%2C%20Austin%2C%20TX%2078759!5e0!3m2!1sen!2sus!4v1234567890123"
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="AMZ Salon Location"
+                    data-testid="map-location"
+                  />
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </div>
