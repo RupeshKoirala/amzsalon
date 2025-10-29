@@ -99,7 +99,9 @@ export const insertAppointmentSchema = createInsertSchema(appointments).omit({
   id: true,
   createdAt: true,
 }).extend({
-  appointmentDate: z.string().or(z.date()),
+  appointmentDate: z.string().min(1, "Please select an appointment date and time").or(z.date()),
+  stylistId: z.number().nullable().optional(),
+  notes: z.string().optional().nullable(),
 });
 
 export type InsertAppointment = z.infer<typeof insertAppointmentSchema>;

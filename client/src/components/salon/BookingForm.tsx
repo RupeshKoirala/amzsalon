@@ -196,6 +196,7 @@ export function BookingForm() {
                       <FormControl>
                         <Input
                           type="datetime-local"
+                          min={new Date().toISOString().slice(0, 16)}
                           {...field}
                           data-testid="input-appointment-date"
                         />
