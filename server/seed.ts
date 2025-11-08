@@ -36,27 +36,27 @@ async function seed() {
     console.log("✓ Seeded stylists");
   }
 
-  // Seed transformations
+  // Seed transformations - Using high-quality generated images
   const existingTransformations = await db.select().from(transformations);
   if (existingTransformations.length === 0) {
     await db.insert(transformations).values([
       {
-        title: "Blonde Highlights Transformation",
-        description: "Beautiful blonde highlights adding dimension and brightness to dark hair.",
-        beforePhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7ad5a73a9a1e99c00db.jpeg",
-        afterPhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7c9a7ed7b959f0b3ea6.jpeg",
+        title: "Highlights & Waves Transformation",
+        description: "Beautiful highlights with voluminous waves adding dimension and brightness to long hair.",
+        beforePhotoUrl: "/attached_assets/generated_images/Before:_Unstyled_long_hair_aa737257.png",
+        afterPhotoUrl: "/attached_assets/generated_images/After:_Styled_highlights_waves_c4dda709.png",
       },
       {
-        title: "Balayage Color Magic",
-        description: "Stunning balayage technique creating natural-looking dimension and depth.",
-        beforePhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7ad5a73a9a1e99c00db.jpeg",
-        afterPhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7c95a73a98c649c0a02.jpeg",
+        title: "Platinum Blonde Balayage",
+        description: "Stunning balayage technique transforming flat blonde into vibrant platinum with perfect waves.",
+        beforePhotoUrl: "/attached_assets/generated_images/Before:_Flat_blonde_hair_b2be5f1b.png",
+        afterPhotoUrl: "/attached_assets/generated_images/After:_Platinum_blonde_balayage_b48a664d.png",
       },
       {
-        title: "Bold Color Change",
-        description: "Complete color transformation from dark to vibrant, fashion-forward tones.",
-        beforePhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7ad5a73a9a1e99c00db.jpeg",
-        afterPhotoUrl: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5d7ca5a73a9fa919c0a19.jpeg",
+        title: "Modern Pixie Cut",
+        description: "Complete style transformation with a modern textured pixie cut for a confident new look.",
+        beforePhotoUrl: "/attached_assets/generated_images/Before:_Short_outdated_cut_5801b654.png",
+        afterPhotoUrl: "/attached_assets/generated_images/After:_Modern_textured_pixie_9f67df90.png",
       },
     ]);
     console.log("✓ Seeded transformations");
