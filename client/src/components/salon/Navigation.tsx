@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+const logoUrl = "https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5ea999127bcc4839252bb.png";
+
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -55,10 +57,17 @@ export function Navigation() {
             <div className="flex-shrink-0">
               <button
                 onClick={() => scrollToSection("hero")}
-                className="font-serif text-2xl md:text-3xl font-bold text-foreground hover-elevate active-elevate-2 transition-all"
+                className="flex items-center gap-3 hover-elevate active-elevate-2 transition-all rounded-md px-2"
                 data-testid="link-home"
               >
-                AMZ Salon
+                <img 
+                  src={logoUrl} 
+                  alt="AMZ Salon" 
+                  className="h-12 md:h-14 w-auto object-contain"
+                />
+                <span className="font-serif text-2xl md:text-3xl font-bold text-foreground">
+                  AMZ Salon
+                </span>
               </button>
             </div>
 

@@ -1,6 +1,10 @@
 import { SectionDivider } from "./SectionDivider";
 import { Scissors, Sparkles, Droplets } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import waitingAreaImage from "@assets/generated_images/Elegant_salon_waiting_area_b03dfb0b.png";
+import productDisplayImage from "@assets/generated_images/Premium_product_display_36aa5cb6.png";
+
+const aboutImageUrl = "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5b91dd4ebe7c705e23831.png";
 
 export function About() {
   const features = [
@@ -26,6 +30,15 @@ export function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionDivider text="ABOUT US" className="mb-12 md:mb-16" />
         
+        {/* Hero Image Section */}
+        <div className="mb-16 rounded-2xl overflow-hidden shadow-2xl">
+          <img 
+            src={aboutImageUrl} 
+            alt="AMZ Salon professional services" 
+            className="w-full h-64 md:h-96 object-cover"
+          />
+        </div>
+        
         <div className="text-center mb-12 md:mb-16">
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
             Your Trusted Hair Transformation Destination
@@ -37,7 +50,7 @@ export function About() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8 mb-16">
           {features.map((feature, index) => (
             <Card
               key={index}
@@ -55,6 +68,24 @@ export function About() {
               </p>
             </Card>
           ))}
+        </div>
+        
+        {/* Salon Atmosphere Images */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="rounded-xl overflow-hidden shadow-lg hover-elevate active-elevate-2 transition-all">
+            <img 
+              src={waitingAreaImage} 
+              alt="Elegant salon waiting area" 
+              className="w-full h-80 object-cover"
+            />
+          </div>
+          <div className="rounded-xl overflow-hidden shadow-lg hover-elevate active-elevate-2 transition-all">
+            <img 
+              src={productDisplayImage} 
+              alt="Premium hair care products" 
+              className="w-full h-80 object-cover"
+            />
+          </div>
         </div>
       </div>
     </section>
