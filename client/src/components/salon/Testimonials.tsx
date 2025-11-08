@@ -12,6 +12,7 @@ import {
   DialogContent,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import happyCustomerImage from "@assets/generated_images/Happy_salon_customer_e6ebf252.png";
 
 export function Testimonials() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -81,6 +82,15 @@ export function Testimonials() {
     <section id="testimonials" className="py-16 md:py-24 lg:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionDivider text="OUR TESTIMONIALS" className="mb-12 md:mb-16" />
+        
+        {/* Happy Customer Banner */}
+        <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl max-w-2xl mx-auto">
+          <img 
+            src={happyCustomerImage} 
+            alt="Happy salon customer with beautiful hairstyle" 
+            className="w-full h-80 md:h-96 object-cover"
+          />
+        </div>
 
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

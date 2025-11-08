@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Slider } from "@/components/ui/slider";
 import { useQuery } from "@tanstack/react-query";
 import type { Transformation } from "@shared/schema";
+import transformationBannerImage from "@assets/generated_images/Dramatic_hair_transformation_da789185.png";
 
 interface BeforeAfterSliderProps {
   transformation: Transformation;
@@ -112,6 +113,15 @@ export function Transformations() {
     <section id="transformations" className="py-16 md:py-24 lg:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionDivider text="TRANSFORMATIONS" className="mb-12 md:mb-16" />
+        
+        {/* Featured Transformation Banner */}
+        <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl">
+          <img 
+            src={transformationBannerImage} 
+            alt="Dramatic hair transformation results" 
+            className="w-full h-64 md:h-80 object-cover"
+          />
+        </div>
         
         <p className="text-center text-lg text-foreground/80 mb-12 max-w-3xl mx-auto">
           See the amazing results our talented stylists create. Drag the slider to reveal the transformation!

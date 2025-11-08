@@ -2,6 +2,7 @@ import { SectionDivider } from "./SectionDivider";
 import { Card, CardHeader, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Scissors, Sparkle, CircleDot } from "lucide-react";
+import stylingCloseupImage from "@assets/generated_images/Professional_styling_close-up_61ec8433.png";
 
 export function Services() {
   const services = [
@@ -44,9 +45,18 @@ export function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionDivider text="Our Services" className="mb-8 md:mb-12" />
         
-        <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center text-foreground mb-12 md:mb-16">
+        <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center text-foreground mb-8">
           HIGH QUALITY PREMIUM SERVICES
         </h2>
+        
+        {/* Featured Service Image */}
+        <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl max-w-3xl mx-auto">
+          <img 
+            src={stylingCloseupImage} 
+            alt="Professional hair styling in progress" 
+            className="w-full h-80 md:h-96 object-cover"
+          />
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (

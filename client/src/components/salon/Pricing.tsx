@@ -1,5 +1,6 @@
 import { SectionDivider } from "./SectionDivider";
 import { Card, CardHeader, CardContent } from "@/components/ui/card";
+import pricingBannerImage from "@assets/generated_images/Professional_haircut_service_9a671b87.png";
 
 export function Pricing() {
   const hairServices = [
@@ -54,6 +55,15 @@ export function Pricing() {
     <section id="pricing" className="py-16 md:py-24 lg:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionDivider text="PRICING" className="mb-12 md:mb-16" />
+        
+        {/* Beautiful Banner Image */}
+        <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl max-w-2xl mx-auto">
+          <img 
+            src={pricingBannerImage} 
+            alt="Professional hair styling services" 
+            className="w-full h-96 object-cover"
+          />
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <Card className="border-card-border hover-elevate transition-all duration-300" data-testid="card-pricing-hair">
