@@ -23,14 +23,14 @@ export function Hero() {
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
       <div 
-        className="absolute inset-0 bg-cover bg-center"
+        className="absolute inset-0 bg-cover bg-center blur-md scale-110"
         style={{ backgroundImage: `url(${heroImage})` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background/90" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_0%,_var(--tw-gradient-stops))] from-transparent via-primary/5 to-background/50" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/75 to-background/95" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_0%,_var(--tw-gradient-stops))] from-transparent via-primary/10 to-background/60" />
       
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
-        <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000">
+        <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 backdrop-blur-sm bg-background/20 rounded-3xl p-8 md:p-12 shadow-2xl border border-primary/10">
           <div className="inline-block">
             <p className="text-sm md:text-base text-muted-foreground tracking-widest uppercase mb-2">
               Booth Rentals Available! Also hiring stylists
@@ -41,25 +41,25 @@ export function Hero() {
           </div>
 
           <div className="space-y-4">
-            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-tight">
-              <span className="block font-serif italic text-3xl md:text-4xl text-primary mb-4">
+            <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-tight drop-shadow-lg">
+              <span className="block font-serif italic text-3xl md:text-4xl text-primary mb-4 drop-shadow-md">
                 WELCOME To
               </span>
               AMZ Salon
             </h1>
-            <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-primary italic">
+            <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-primary italic drop-shadow-md">
               Transform your looks with us!
             </p>
           </div>
 
-          <p className="max-w-3xl mx-auto text-base md:text-lg lg:text-xl text-foreground/90 leading-relaxed px-4">
+          <p className="max-w-3xl mx-auto text-base md:text-lg lg:text-xl text-foreground leading-relaxed px-4 drop-shadow-sm">
             Our salon is a full service hair salon providing the best in hair designs, cuts, facial, 
             coloring, highlights, treatments, Brazilian blowout, eyebrows threading, waxing and body 
             wax located in 183 North Austin area. We create a look that expresses your unique style 
             and personality.
           </p>
 
-          <p className="max-w-2xl mx-auto text-sm md:text-base text-muted-foreground leading-relaxed px-4">
+          <p className="max-w-2xl mx-auto text-sm md:text-base text-foreground/90 leading-relaxed px-4 drop-shadow-sm">
             AMZ also provides facial treatments and massage services to satisfy your personal needs 
             at a reasonable price. Our dedicated and licensed staff will make sure you receive the 
             comfort and care you need.
