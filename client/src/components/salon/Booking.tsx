@@ -13,7 +13,7 @@ export function Booking() {
           <img 
             src={elegantPricingImage} 
             alt="Our luxury salon services" 
-            className="w-full h-64 md:h-80 object-cover"
+            className="w-full h-64 md:h-80 object-cover object-center"
           />
         </div>
         

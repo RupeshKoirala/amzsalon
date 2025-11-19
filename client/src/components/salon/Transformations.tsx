@@ -58,7 +58,7 @@ export function Transformations() {
           <img 
             src={transformationBannerImage} 
             alt="Dramatic hair transformation results" 
-            className="w-full h-64 md:h-80 object-cover"
+            className="w-full h-64 md:h-80 object-cover object-center"
           />
         </div>
         

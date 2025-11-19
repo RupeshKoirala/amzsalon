@@ -35,7 +35,7 @@ export function About() {
           <img 
             src={aboutImageUrl} 
             alt="AMZ Salon professional services" 
-            className="w-full h-64 md:h-96 object-cover"
+            className="w-full h-64 md:h-96 object-cover object-center"
           />
         </div>
         
@@ -76,14 +76,14 @@ export function About() {
             <img 
               src={waitingAreaImage} 
               alt="Elegant salon waiting area" 
-              className="w-full h-80 object-cover"
+              className="w-full h-80 object-cover object-center"
             />
           </div>
           <div className="rounded-xl overflow-hidden shadow-lg hover-elevate active-elevate-2 transition-all">
             <img 
               src={productDisplayImage} 
               alt="Premium hair care products" 
-              className="w-full h-80 object-cover"
+              className="w-full h-80 object-cover object-center"
             />
           </div>
         </div>

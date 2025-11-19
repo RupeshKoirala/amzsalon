@@ -61,7 +61,7 @@ export function Pricing() {
           <img 
             src={pricingBannerImage} 
             alt="Professional hair styling services" 
-            className="w-full h-96 object-cover"
+            className="w-full h-96 object-cover object-center"
           />
         </div>
 

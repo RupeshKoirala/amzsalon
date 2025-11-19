@@ -88,7 +88,7 @@ export function Testimonials() {
           <img 
             src={happyCustomerImage} 
             alt="Happy salon customer with beautiful hairstyle" 
-            className="w-full h-80 md:h-96 object-cover"
+            className="w-full h-80 md:h-96 object-cover object-center"
           />
         </div>
 
