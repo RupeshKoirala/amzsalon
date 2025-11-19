@@ -93,7 +93,7 @@ export function Testimonials() {
         </div>
 
         <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
             {testimonials.slice(0, 3).map((testimonial, index) => (
               <Card
                 key={index}

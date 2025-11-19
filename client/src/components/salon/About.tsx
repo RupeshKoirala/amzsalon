@@ -50,7 +50,7 @@ export function About() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8 mb-16 justify-items-center">
           {features.map((feature, index) => (
             <Card
               key={index}
@@ -71,7 +71,7 @@ export function About() {
         </div>
         
         {/* Salon Atmosphere Images */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center">
           <div className="rounded-xl overflow-hidden shadow-lg hover-elevate active-elevate-2 transition-all">
             <img 
               src={waitingAreaImage} 

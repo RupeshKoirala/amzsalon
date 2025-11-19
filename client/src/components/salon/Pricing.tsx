@@ -65,7 +65,7 @@ export function Pricing() {
           />
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 justify-items-center">
           <Card className="border-card-border hover-elevate transition-all duration-300" data-testid="card-pricing-hair">
             <CardHeader className="border-b border-card-border pb-6">
               <h3 className="font-serif text-2xl md:text-3xl font-bold text-center text-foreground">
