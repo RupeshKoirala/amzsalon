@@ -66,7 +66,7 @@ export function Transformations() {
           See the amazing results our talented stylists create every day!
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {transformations.map((transformation) => (
             <BeforeAfterSlider
               key={transformation.id}

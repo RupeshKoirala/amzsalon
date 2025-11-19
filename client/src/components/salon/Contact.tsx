@@ -63,7 +63,7 @@ export function Contact() {
         <SectionDivider text="GET IN TOUCH" className="mb-12 md:mb-16" />
 
         <div className="max-w-4xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Card className="border-card-border">
               <CardContent className="p-6">
                 <h3 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-6">
