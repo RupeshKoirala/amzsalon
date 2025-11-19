@@ -115,7 +115,7 @@ export function Navigation() {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="px-4 py-3 text-left text-sm font-medium text-foreground hover-elevate active-elevate-2 rounded-md transition-all"
+                  className="px-4 py-3 text-center text-sm font-medium text-foreground hover-elevate active-elevate-2 rounded-md transition-all"
                   data-testid={`mobile-link-${link.name.toLowerCase()}`}
                 >
                   {link.name}

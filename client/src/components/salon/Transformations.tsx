@@ -14,7 +14,7 @@ function BeforeAfterSlider({ transformation }: BeforeAfterSliderProps) {
       className="border-card-border hover-elevate active-elevate-2 transition-all"
       data-testid={`card-transformation-${transformation.id}`}
     >
-      <CardContent className="p-6">
+      <CardContent className="p-6 text-center">
         <h3 className="font-serif text-xl font-bold text-foreground mb-2">
           {transformation.title}
         </h3>

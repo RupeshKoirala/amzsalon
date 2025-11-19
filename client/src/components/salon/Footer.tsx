@@ -127,7 +127,7 @@ export function Footer() {
               </a>
             </div>
 
-            <div className="text-sm text-muted-foreground text-center md:text-left">
+            <div className="text-sm text-muted-foreground text-center">
               <p>
                 © {new Date().getFullYear()} AMZ Salon Austin. All rights reserved.
               </p>
