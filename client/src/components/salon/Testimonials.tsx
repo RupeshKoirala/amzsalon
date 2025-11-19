@@ -2,21 +2,14 @@ import { useState } from "react";
 import { SectionDivider } from "./SectionDivider";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ChevronLeft, ChevronRight, Star, Plus } from "lucide-react";
+import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
-import { ReviewForm } from "./ReviewForm";
 import { useQuery } from "@tanstack/react-query";
 import type { Review } from "@shared/schema";
-import {
-  Dialog,
-  DialogContent,
-  DialogTrigger,
-} from "@/components/ui/dialog";
 import happyCustomerImage from "@assets/generated_images/Happy_salon_customer_e6ebf252.png";
 
 export function Testimonials() {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [showForm, setShowForm] = useState(false);
 
   // Fetch reviews from database
   const { data: dbReviews, isLoading } = useQuery<Review[]>({
@@ -173,24 +166,6 @@ export function Testimonials() {
                 <Star key={i} className={`w-5 h-5 ${i < 4 ? 'fill-primary text-primary' : 'fill-muted text-muted'}`} />
               ))}
             </div>
-          </div>
-
-          <div className="mt-12 text-center">
-            <Dialog open={showForm} onOpenChange={setShowForm}>
-              <DialogTrigger asChild>
-                <Button
-                  size="lg"
-                  className="rounded-full"
-                  data-testid="button-write-review"
-                >
-                  <Plus className="w-5 h-5 mr-2" />
-                  Write a Review
-                </Button>
-              </DialogTrigger>
-              <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">
-                <ReviewForm />
-              </DialogContent>
-            </Dialog>
           </div>
         </div>
       </div>
