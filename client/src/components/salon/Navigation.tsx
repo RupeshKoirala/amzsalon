@@ -37,9 +37,7 @@ export function Navigation() {
     { name: "Services", id: "services" },
     { name: "Pricing", id: "pricing" },
     { name: "Gallery", id: "gallery" },
-    { name: "Stylists", id: "stylists" },
     { name: "Testimonials", id: "testimonials" },
-    { name: "Booking", id: "booking" },
     { name: "Contact", id: "contact" },
   ];
 
@@ -57,14 +55,9 @@ export function Navigation() {
             <div className="flex-shrink-0">
               <button
                 onClick={() => scrollToSection("hero")}
-                className="flex items-center gap-3 hover-elevate active-elevate-2 transition-all rounded-md px-2"
+                className="hover-elevate active-elevate-2 transition-all rounded-md px-2"
                 data-testid="link-home"
               >
-                <img 
-                  src={logoUrl} 
-                  alt="AMZ Salon" 
-                  className="h-12 md:h-14 w-auto object-contain"
-                />
                 <span className="font-serif text-2xl md:text-3xl font-bold text-foreground">
                   AMZ Salon
                 </span>

@@ -68,11 +68,11 @@ export function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-6">
             <Button
               size="lg"
-              onClick={() => scrollToSection("booking")}
+              onClick={() => scrollToSection("contact")}
               className="group text-base md:text-lg px-8 py-6 rounded-full"
-              data-testid="button-book-appointment"
+              data-testid="button-contact-us"
             >
-              Book Appointment
+              Contact Us
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button
