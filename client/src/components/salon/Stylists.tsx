@@ -44,7 +44,7 @@ export function Stylists() {
                     <AvatarImage
                       src={stylist.photoUrl}
                       alt={stylist.name}
-                      className="object-cover"
+                      className="object-cover object-center"
                     />
                     <AvatarFallback className="rounded-none text-4xl font-serif">
                       {stylist.name.split(' ').map(n => n[0]).join('')}
