@@ -134,13 +134,13 @@ export function Footer() {
               <p className="mt-1">
                 Designed by{" "}
                 <a
-                  href="https://projectelevatehub.com/"
+                  href="https://projectelevate.biz/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors"
                   data-testid="link-designer"
                 >
-                  ProjectElevateHub
+                  ProjectElevateBiz
                 </a>
               </p>
             </div>
