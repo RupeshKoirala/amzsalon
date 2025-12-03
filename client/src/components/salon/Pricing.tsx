@@ -13,14 +13,14 @@ export function Pricing() {
     { name: "Color", price: 60, starting: true },
     { name: "Partial Highlight", price: 75, starting: true },
     { name: "Full Highlight", price: 85, starting: true },
-    { name: "Brazilian Blowout", price: 130, starting: false },
+    { name: "Brazilian Blowout", price: 135, starting: true },
     { name: "Eyebrow tint", price: 10, starting: false },
     { name: "Updo's", price: 25, starting: true },
   ];
 
   const threadingServices = [
-    { name: "Eyebrow", price: 10, starting: false },
-    { name: "Upper Lip", price: 5, starting: false },
+    { name: "Eyebrow", price: 12, starting: false },
+    { name: "Upper Lip", price: 6, starting: false },
     { name: "Cheek", price: 8, starting: false },
     { name: "Chin", price: 5, starting: false },
     { name: "Forehead", price: 5, starting: false },
@@ -28,15 +28,15 @@ export function Pricing() {
   ];
 
   const waxingServices = [
-    { name: "Eyebrow", price: 10, starting: false },
+    { name: "Eyebrow", price: 12, starting: false },
     { name: "Upper Lip", price: 6, starting: false },
     { name: "Chin", price: 6, starting: false },
     { name: "Cheek", price: 8, starting: false },
-    { name: "Full face", price: 25, starting: true },
-    { name: "Full Arm", price: 35, starting: false },
+    { name: "Full face", price: 30, starting: true },
+    { name: "Full Arm", price: 40, starting: false },
     { name: "Under Arm", price: 12, starting: false },
     { name: "Half Leg", price: 35, starting: false },
-    { name: "Full Leg", price: 45, starting: false },
+    { name: "Full Leg", price: 50, starting: false },
     { name: "Full Back", price: 30, starting: false },
     { name: "Bikini Wax", price: 35, starting: false },
   ];
