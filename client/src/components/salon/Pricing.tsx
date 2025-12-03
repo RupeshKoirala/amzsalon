@@ -4,11 +4,11 @@ import pricingBannerImage from "@assets/generated_images/Professional_haircut_se
 
 export function Pricing() {
   const hairServices = [
-    { name: "Men's cut", price: 22, starting: true },
-    { name: "Women's cut", price: 30, starting: true },
+    { name: "Men's cut", price: 25, starting: true },
+    { name: "Women's cut", price: 35, starting: true },
     { name: "Kid's cut", price: 20, starting: true },
     { name: "Blow dry and styling", price: 25, starting: true },
-    { name: "Bang's trim", price: 8, starting: true },
+    { name: "Bang's trim", price: 10, starting: true },
     { name: "Deep Conditional Treatment", price: 20, starting: true },
     { name: "Color", price: 60, starting: true },
     { name: "Partial Highlight", price: 75, starting: true },
