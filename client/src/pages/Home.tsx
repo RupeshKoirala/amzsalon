@@ -1,5 +1,4 @@
 import { Hero } from "@/components/salon/Hero";
-import { About } from "@/components/salon/About";
 import { Services } from "@/components/salon/Services";
 import { Pricing } from "@/components/salon/Pricing";
 import { Gallery } from "@/components/salon/Gallery";
@@ -14,7 +13,6 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <Navigation />
       <Hero />
-      <About />
       <Services />
       <Pricing />
       <Gallery />

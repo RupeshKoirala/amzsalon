@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Facebook, Instagram, Music } from "lucide-react";
 import heroImage from "@assets/generated_images/Luxury_salon_interior_hero_0da4e574.png";
 
 export function Hero() {
@@ -84,6 +84,36 @@ export function Hero() {
             >
               View Services
             </Button>
+          </div>
+
+          <div className="flex items-center justify-center gap-6 pt-4">
+            <a
+              href="https://www.facebook.com/p/AMZ-SALON-100063525071265/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-facebook"
+            >
+              <Facebook className="w-6 h-6" />
+            </a>
+            <a
+              href="https://www.instagram.com/amzsalonaustin/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-instagram"
+            >
+              <Instagram className="w-6 h-6" />
+            </a>
+            <a
+              href="https://www.tiktok.com/@amzsalon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-tiktok"
+            >
+              <Music className="w-6 h-6" />
+            </a>
           </div>
         </div>
       </div>

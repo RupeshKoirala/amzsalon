@@ -1,4 +1,4 @@
-import { Facebook, Instagram } from "lucide-react";
+import { Facebook, Instagram, Music } from "lucide-react";
 
 export function Footer() {
   return (
@@ -124,6 +124,15 @@ export function Footer() {
                 data-testid="link-instagram"
               >
                 <Instagram className="w-5 h-5" />
+              </a>
+              <a
+                href="https://www.tiktok.com/@amzsalon"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors"
+                data-testid="link-tiktok"
+              >
+                <Music className="w-5 h-5" />
               </a>
             </div>
 
