@@ -9,20 +9,17 @@ export function Services() {
     {
       icon: Scissors,
       title: "Hair Service",
-      description: "At AMZ Salon, We deliver hair services that include some of the industry's latest trends. What we offer here are natural-looking hair designs, cut, coloring, highlights, treatments, extensions, as well as extension removal. Coloring services include highlights, lowlights, balayage, and regrowth touch-ups, and treatments for your looks. We are trained in advanced techniques for cutting and coloring to provide fresh, beautiful styles. We offer full hair service for men and women in Austin, Texas.",
-      image: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5bcd7b99b31ef59428313.png"
+      description: "At AMZ Salon, We deliver hair services that include some of the industry's latest trends. What we offer here are natural-looking hair designs, cut, coloring, highlights, treatments, extensions, as well as extension removal. Coloring services include highlights, lowlights, balayage, and regrowth touch-ups, and treatments for your looks. We are trained in advanced techniques for cutting and coloring to provide fresh, beautiful styles. We offer full hair service for men and women in Austin, Texas."
     },
     {
       icon: Sparkle,
       title: "Waxing Service",
-      description: "We are specialized in waxing and skincare. We provide services from brow shaping to bikini waxes, and everything in between. We maintain high standards, pay attention to detail, and provide excellent customer service.",
-      image: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5bcd7b99b31a794428314.png"
+      description: "We are specialized in waxing and skincare. We provide services from brow shaping to bikini waxes, and everything in between. We maintain high standards, pay attention to detail, and provide excellent customer service."
     },
     {
       icon: CircleDot,
       title: "Threading",
-      description: "Eyebrow threading is a routine of forming the eyebrows using a cotton string. The twisting action of the string traps the hair and lifts it out of the follicle. It's an exceptionally gentle and easy method for removing undesirable facial hair.",
-      image: "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/irRIPLCsfElfITNti12E/media/66e5bcd776bc366249c0a9ab.png"
+      description: "Eyebrow threading is a routine of forming the eyebrows using a cotton string. The twisting action of the string traps the hair and lifts it out of the follicle. It's an exceptionally gentle and easy method for removing undesirable facial hair."
     }
   ];
 
@@ -62,25 +59,17 @@ export function Services() {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="overflow-hidden hover-elevate active-elevate-2 transition-all duration-300 hover:shadow-xl border-card-border group"
+              className="hover-elevate active-elevate-2 transition-all duration-300 hover:shadow-xl border-card-border"
               data-testid={`card-service-${index}`}
             >
-              <div className="relative h-64 overflow-hidden">
-                <img
-                  src={service.image}
-                  alt={service.title}
-                  className="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4">
-                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/90 mb-3">
-                    <service.icon className="w-6 h-6 text-primary-foreground" />
-                  </div>
-                  <h3 className="font-serif text-2xl font-bold text-foreground">
-                    {service.title}
-                  </h3>
+              <CardHeader className="text-center border-b border-card-border pb-6">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-3 mx-auto">
+                  <service.icon className="w-6 h-6 text-primary" />
                 </div>
-              </div>
+                <h3 className="font-serif text-2xl font-bold text-foreground">
+                  {service.title}
+                </h3>
+              </CardHeader>
               
               <CardContent className="p-6">
                 <p className="text-sm md:text-base text-foreground/80 leading-relaxed line-clamp-6">
