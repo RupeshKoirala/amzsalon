@@ -2,7 +2,7 @@ import { SectionDivider } from "./SectionDivider";
 import { Card, CardHeader, CardContent, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Scissors, Sparkle, CircleDot } from "lucide-react";
-import stylingCloseupImage from "@assets/generated_images/Professional_styling_close-up_61ec8433.png";
+import servicesImage from "@assets/generated_images/luxury_salon_services_styling_station.png";
 
 export function Services() {
   const services = [
@@ -49,8 +49,8 @@ export function Services() {
         {/* Featured Service Image */}
         <div className="mb-12 rounded-2xl overflow-hidden shadow-2xl max-w-3xl mx-auto">
           <img 
-            src={stylingCloseupImage} 
-            alt="Professional hair styling in progress" 
+            src={servicesImage} 
+            alt="Professional salon services and styling station" 
             className="w-full h-80 md:h-96 object-cover object-center"
           />
         </div>
