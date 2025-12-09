@@ -1,4 +1,5 @@
-import { Facebook, Instagram, Music } from "lucide-react";
+import { Facebook, Instagram } from "lucide-react";
+import { SiTiktok } from "react-icons/si";
 
 export function Footer() {
   return (
@@ -132,7 +133,7 @@ export function Footer() {
                 className="text-muted-foreground hover:text-primary transition-colors"
                 data-testid="link-tiktok"
               >
-                <Music className="w-5 h-5" />
+                <SiTiktok className="w-5 h-5" />
               </a>
             </div>
 

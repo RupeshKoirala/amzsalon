@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Facebook, Instagram, Music } from "lucide-react";
+import { ArrowRight, Facebook, Instagram } from "lucide-react";
+import { SiTiktok } from "react-icons/si";
 import heroImage from "@assets/generated_images/Luxury_salon_interior_hero_0da4e574.png";
 
 export function Hero() {
@@ -112,7 +113,7 @@ export function Hero() {
               className="text-foreground/80 hover:text-primary transition-colors"
               data-testid="hero-link-tiktok"
             >
-              <Music className="w-6 h-6" />
+              <SiTiktok className="w-6 h-6" />
             </a>
           </div>
         </div>
