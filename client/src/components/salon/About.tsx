@@ -1,5 +1,5 @@
 import { SectionDivider } from "./SectionDivider";
-import { Scissors, Sparkles, Droplets } from "lucide-react";
+import { Sparkles, Droplets } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import waitingAreaImage from "@assets/generated_images/Elegant_salon_waiting_area_b03dfb0b.png";
 import productDisplayImage from "@assets/generated_images/Premium_product_display_36aa5cb6.png";
@@ -8,11 +8,6 @@ const aboutImageUrl = "https://images.leadconnectorhq.com/image/f_webp/q_80/r_12
 
 export function About() {
   const features = [
-    {
-      icon: Scissors,
-      title: "Professional Tools",
-      description: "State-of-the-art equipment for exceptional results"
-    },
     {
       icon: Sparkles,
       title: "Quality Products",
@@ -50,7 +45,7 @@ export function About() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-6 lg:gap-8 mb-16">
           {features.map((feature, index) => (
             <Card
               key={index}
