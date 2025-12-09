@@ -32,11 +32,41 @@ export function Hero() {
       
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
         <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 backdrop-blur-sm bg-background/20 rounded-3xl p-8 md:p-12 shadow-2xl border border-primary/10">
+          <div className="flex items-center justify-center gap-6">
+            <a
+              href="https://www.facebook.com/p/AMZ-SALON-100063525071265/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-facebook"
+            >
+              <Facebook className="w-6 h-6" />
+            </a>
+            <a
+              href="https://www.instagram.com/amzsalonaustin/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-instagram"
+            >
+              <Instagram className="w-6 h-6" />
+            </a>
+            <a
+              href="https://www.tiktok.com/@amzsalon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 hover:text-primary transition-colors"
+              data-testid="hero-link-tiktok"
+            >
+              <SiTiktok className="w-6 h-6" />
+            </a>
+          </div>
+
           <div>
-            <p className="text-sm md:text-base text-muted-foreground tracking-widest uppercase mb-2">
+            <p className="text-lg md:text-xl lg:text-2xl font-bold text-foreground tracking-widest uppercase mb-2">
               Walk-in welcome for Threading
             </p>
-            <p className="text-sm md:text-base text-muted-foreground">
+            <p className="text-lg md:text-xl lg:text-2xl font-bold text-foreground">
               For other services call and make an appointment
             </p>
           </div>
@@ -87,35 +117,6 @@ export function Hero() {
             </Button>
           </div>
 
-          <div className="flex items-center justify-center gap-6 pt-4">
-            <a
-              href="https://www.facebook.com/p/AMZ-SALON-100063525071265/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground/80 hover:text-primary transition-colors"
-              data-testid="hero-link-facebook"
-            >
-              <Facebook className="w-6 h-6" />
-            </a>
-            <a
-              href="https://www.instagram.com/amzsalonaustin/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground/80 hover:text-primary transition-colors"
-              data-testid="hero-link-instagram"
-            >
-              <Instagram className="w-6 h-6" />
-            </a>
-            <a
-              href="https://www.tiktok.com/@amzsalon"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground/80 hover:text-primary transition-colors"
-              data-testid="hero-link-tiktok"
-            >
-              <SiTiktok className="w-6 h-6" />
-            </a>
-          </div>
         </div>
       </div>
 
