@@ -31,15 +31,6 @@ export function Hero() {
       
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
         <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 backdrop-blur-sm bg-background/20 rounded-3xl p-8 md:p-12 shadow-2xl border border-primary/10">
-          <div className="inline-block">
-            <p className="text-sm md:text-base text-muted-foreground tracking-widest uppercase mb-2">
-              Booth Rentals Available! Also hiring stylists
-            </p>
-            <p className="text-lg md:text-xl text-primary font-semibold">
-              (512) 249-5267
-            </p>
-          </div>
-
           <div className="space-y-4">
             <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground leading-tight drop-shadow-lg">
               <span className="block font-serif italic text-3xl md:text-4xl text-primary mb-4 drop-shadow-md">
