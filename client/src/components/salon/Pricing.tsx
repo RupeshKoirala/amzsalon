@@ -19,7 +19,7 @@ export function Pricing() {
   ];
 
   const threadingServices = [
-    { name: "Eyebrow", price: 12, starting: false },
+    { name: "Eyebrow", price: 11, starting: false },
     { name: "Upper Lip", price: 6, starting: false },
     { name: "Cheek", price: 8, starting: false },
     { name: "Chin", price: 5, starting: false },
@@ -28,7 +28,7 @@ export function Pricing() {
   ];
 
   const waxingServices = [
-    { name: "Eyebrow", price: 12, starting: false },
+    { name: "Eyebrow", price: 11, starting: false },
     { name: "Upper Lip", price: 6, starting: false },
     { name: "Chin", price: 6, starting: false },
     { name: "Cheek", price: 8, starting: false },
@@ -39,6 +39,12 @@ export function Pricing() {
     { name: "Full Leg", price: 50, starting: false },
     { name: "Full Back", price: 30, starting: false },
     { name: "Bikini Wax", price: 35, starting: false },
+  ];
+
+  const facialServices = [
+    { name: "Murad Facial", price: 75, starting: false },
+    { name: "Diamond Facial", price: 70, starting: false },
+    { name: "Dermalogical Facial", price: 99, starting: false },
   ];
 
   const PriceItem = ({ name, price, starting }: { name: string; price: number; starting: boolean }) => (
@@ -65,7 +71,7 @@ export function Pricing() {
           />
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <Card className="border-card-border hover-elevate transition-all duration-300" data-testid="card-pricing-hair">
             <CardHeader className="border-b border-card-border pb-6">
               <h3 className="font-serif text-2xl md:text-3xl font-bold text-center text-foreground">
@@ -90,6 +96,21 @@ export function Pricing() {
             <CardContent className="p-6">
               <div className="space-y-1">
                 {threadingServices.map((service, index) => (
+                  <PriceItem key={index} {...service} />
+                ))}
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="border-card-border hover-elevate transition-all duration-300" data-testid="card-pricing-facial">
+            <CardHeader className="border-b border-card-border pb-6">
+              <h3 className="font-serif text-2xl md:text-3xl font-bold text-center text-foreground">
+                Facial
+              </h3>
+            </CardHeader>
+            <CardContent className="p-6">
+              <div className="space-y-1">
+                {facialServices.map((service, index) => (
                   <PriceItem key={index} {...service} />
                 ))}
               </div>
