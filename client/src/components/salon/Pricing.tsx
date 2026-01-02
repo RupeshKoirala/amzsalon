@@ -16,6 +16,7 @@ export function Pricing() {
     { name: "Brazilian Blowout", price: 135, starting: true },
     { name: "Eyebrow tint", price: 10, starting: false },
     { name: "Updo's", price: 25, starting: true },
+    { name: "Head massage", price: 30, starting: false },
   ];
 
   const threadingServices = [
